@@ -113,12 +113,20 @@ def project_view(request, pk):
         raise Http404
     deliveries = sorted([d for d in db().deliverables(project.id) if published_visible(d)], key=lambda d: natural_key(d.folder))
     documents = []
+    report_groups = []
     for deliverable in deliveries:
         deliverable.documents = []
         for report in deliverable.reports or [{'path': '', 'title': 'Supporting files'}]:
             document = {'deliverable': deliverable, 'path': report['path'], 'title': report['title'], 'url': f'?{urlencode({"deliverable": str(deliverable.pk), "report": report["path"]})}'}
             deliverable.documents.append(document)
             documents.append(document)
+        group_reports = [document for document in deliverable.documents if document['path']]
+        if group_reports:
+            report_groups.append({
+                'title': deliverable.folder,
+                'reports': group_reports,
+                'nested': len(group_reports) > 1 or any('/' in document['path'] for document in group_reports),
+            })
     reports = [document for document in documents if document['path']]
     supplemental_deliveries = [document for document in documents if not document['path']]
     if not documents:
@@ -133,7 +141,7 @@ def project_view(request, pk):
     index = navigation.index(selected)
     item = selected['deliverable']
     supplements = discover_supplements(item.files)
-    return render(request, 'portal/project.html', {'project': project, 'reports': reports, 'supplemental_deliveries': supplemental_deliveries, 'selected': selected, 'previous': navigation[index - 1] if index else None, 'next': navigation[index + 1] if index + 1 < len(navigation) else None, 'supplements': supplements})
+    return render(request, 'portal/project.html', {'project': project, 'reports': reports, 'report_groups': report_groups, 'supplemental_deliveries': supplemental_deliveries, 'selected': selected, 'previous': navigation[index - 1] if index else None, 'next': navigation[index + 1] if index + 1 < len(navigation) else None, 'supplements': supplements})
 
 
 @login_required

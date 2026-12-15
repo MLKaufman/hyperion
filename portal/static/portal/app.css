@@ -24,3 +24,5 @@
 .auth-card textarea{font:inherit;width:100%;border:1px solid #bacbc1;border-radius:6px;padding:11px;resize:vertical}
 
 .diagnostic-filters{display:flex;flex-wrap:wrap;align-items:end;gap:14px;margin-top:20px}.diagnostic-filters label{display:flex;flex-direction:column;gap:6px;font-size:13px}.diagnostic-filters select{font:inherit;max-width:100%;padding:9px;border:1px solid var(--line);border-radius:6px;background:white}
+
+.report-group{margin:16px 0}.report-group-title{margin:0;padding:6px 12px;font-size:12px;font-weight:600;line-height:1.5;letter-spacing:normal;overflow-wrap:anywhere}.report-group-children{margin-left:12px;padding-left:8px;border-left:1px solid var(--line)}
