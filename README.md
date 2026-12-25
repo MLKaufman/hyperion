@@ -1,3 +1,5 @@
+<img src="portal/static/portal/hyperion.svg" width="160" alt="Hyperion logo">
+
 # Hyperion
 
 A single-container research report portal. Point it at your reports folder and

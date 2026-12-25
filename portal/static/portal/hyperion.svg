@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="#163b36" stroke-width="4" stroke-linejoin="round">
+  <title>Hyperion — research reports in tow</title>
+  <defs>
+    <path id="moon" d="M68 128Q62 111 73 84L88 57Q95 43 110 36L128 22Q142 13 158 16L178 20Q194 24 204 38L222 57Q233 70 235 86L244 123Q247 142 239 158L235 176Q225 195 209 209L192 220Q178 227 158 222L136 214Q124 208 110 193L82 164Q71 152 68 128Z"/>
+    <clipPath id="limb"><use href="#moon"/></clipPath>
+    <path id="tow" d="M93.72 172.21C132 154.36 167 138.242 209 103"/>
+    <path id="crater" d="M-16 6C-22-10 6-23 16-9C6-16-15-6-16 6Z"/>
+    <rect id="sheet" x="-16" y="-21" width="32" height="42" fill="white" stroke-width="3.3"/>
+  </defs>
+  <use href="#moon" fill="#f7f9f6"/>
+  <g clip-path="url(#limb)" stroke="none">
+    <path fill="#cbdad2" d="M149 10C190 30 212 60 205 111Q195 184 123 213L211 246L281 119L211 8Z"/>
+    <path fill="#839e94" d="M192 21Q232 73 219 132Q203 198 150 226L254 233L254 60Z"/>
+    <g fill="#78948b">
+      <use href="#crater" transform="translate(125 70) rotate(-18) scale(1.46)"/>
+      <use href="#crater" transform="translate(156 104) rotate(12)"/>
+      <use href="#crater" transform="translate(170 190) rotate(-12) scale(1.18)"/>
+      <circle cx="150" cy="41" r="4"/><circle cx="130" cy="90" r="5"/><circle cx="176" cy="72" r="7"/>
+      <circle cx="164" cy="60" r="2.5"/><circle cx="99" cy="108" r="2.5"/>
+    </g>
+  </g>
+  <use href="#moon"/>
+  <!-- The final tangent and nozzle share the same -40 degree axis. -->
+  <use href="#tow" stroke="white" stroke-width="14"/>
+  <use href="#tow" stroke="#008664" stroke-width="5"/>
+  <g transform="translate(209 103) rotate(-40)" stroke-width="3.5">
+    <path fill="#163b36" d="M0-9L17-6V6L0 9Z"/>
+    <path fill="#fff" d="M24-8L8-39L23-39L82-8V8L23 39H8L24 8Z"/>
+    <path fill="#008664" stroke="none" d="M11-37H22L31-32H14ZM11 37H22L31 32H14Z"/>
+    <path fill="white" d="M12-10L65-13Q92-12 126 0Q92 12 65 13L12 10Z"/>
+    <path fill="#163b36" stroke="none" d="M71-7Q92-6 101 0Q92 6 71 7L77 0Z"/>
+    <path fill="#008664" stroke="none" d="M14-3H62L54 3H14Z"/>
+  </g>
+  <!-- Report sheets and freight case -->
+  <g stroke-width="2.6">
+    <!-- Branching tree -->
+    <g transform="translate(45 36) rotate(-30) scale(.73)">
+      <use href="#sheet"/>
+      <path stroke="#008664" d="M-11 1H-6M9-12H1V-4H9M1-8H-6V10H9M-6 2H9"/>
+      <path d="M-10 15H5"/>
+    </g>
+    <!-- Expression heatmap -->
+    <g transform="translate(27 77) rotate(-14) scale(.85)">
+      <use href="#sheet"/>
+      <path d="M-10-14H8"/>
+      <g stroke="none" fill="#008664">
+        <path d="M-10-9h6v6h-6zM4-2h6v6H4zM-3 5h6v6h-6z"/>
+        <path opacity=".55" d="M-3-9h6v6h-6zM-10-2h6v6h-6zM4 5h6v6H4z"/>
+        <path opacity=".22" d="M4-9h6v6H4zM-3-2h6v6h-6zM-10 5h6v6h-6z"/>
+      </g>
+    </g>
+    <!-- Cluster plot -->
+    <g transform="translate(70 79) rotate(18) scale(.84)">
+      <use href="#sheet"/>
+      <path d="M-10-13V13H11"/>
+      <path stroke="#008664" stroke-linecap="round" stroke-width="4" d="M-4 1h0M1 3h0M-3 7h0M4-8h0M8-4h0M9-11h0"/>
+    </g>
+    <!-- Time series -->
+    <g transform="translate(110 116) rotate(24) scale(.86)">
+      <use href="#sheet"/>
+      <path d="M-10-14H5M-10 13H10"/>
+      <path stroke="#008664" stroke-width="3.5" d="M-11 6L-4-3L2 1L11-9"/>
+    </g>
+    <!-- Bar chart -->
+    <g transform="translate(30 126) rotate(-26) scale(.89)">
+      <use href="#sheet"/>
+      <path d="M-10-14H9M-10 14H10"/>
+      <path stroke="#008664" stroke-width="4" d="M-8 8V1M0 8V-8M8 8V-3"/>
+    </g>
+    <!-- Results table -->
+    <g transform="translate(40 155) rotate(-17)">
+      <use href="#sheet"/>
+      <path stroke="#008664" stroke-width="5" d="M-10-12H10"/>
+      <path d="M-10-4H10M-10 3H10M-10 10H10"/>
+    </g>
+    <!-- DNA -->
+    <g transform="translate(65 132) rotate(7) scale(1.1)">
+      <use href="#sheet"/>
+      <path stroke="#008664" stroke-width="3" d="M-8-15C-8-2 8-2 8 14M8-15C8-2-8-2-8 14M-6-10H6M-6 9H6"/>
+    </g>
+  </g>
+  <g transform="translate(62 187) rotate(-25)">
+    <path fill="white" d="M-35-25H35V25H-35Z"/>
+    <path fill="#008664" stroke="none" d="M-33-23H33V-13H-33Z"/>
+    <path d="M-35-11H35M-24-11V25M24-11V25"/>
+    <path stroke-width="3" d="M-11 1H11M-11 9H4"/>
+  </g>
+</svg>
